@@ -1,0 +1,9 @@
+Stations_id;Stationshoehe;Geogr.Breite;Geogr.Laenge;von_datum;bis_datum;Stationsname
+  1103;  566.00; 48.0780; 11.9670;19000101;19310430;Ebersberg-Halbing
+  1103;  566.00; 48.0781; 11.9682;19310501;19370531;Ebersberg-Halbing
+  1103;  566.00; 48.0780; 11.9670;19370601;19480608;Ebersberg-Halbing
+  1103;  575.00; 48.0777; 11.9614;19480609;19751231;Ebersberg-Halbing
+  1103;  571.00; 48.0755; 11.9550;19760101;19890930;Ebersberg-Halbing
+  1103;  570.00; 48.0791; 11.9550;19900101;19930531;Ebersberg-Halbing
+  1103;  574.00; 48.0778; 11.9552;19930601;20060930;Ebersberg-Halbing
+  1103;  591.50; 48.1003; 11.9872;20061001;        ;Ebersberg-Halbing

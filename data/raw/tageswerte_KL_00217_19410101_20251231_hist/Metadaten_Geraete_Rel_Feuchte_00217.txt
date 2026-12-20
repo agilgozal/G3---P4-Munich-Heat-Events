@@ -1,0 +1,10 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+217;Ammerland;;;;;19410101;19410131;Gerätetyp unbekannt;Feuchteregistrierung, konv.;eor;
+217;Ammerland;11.37;47.9;661;2;19410201;19710331;Hygrograph nach Frankenberg;Feuchteregistrierung, konv.;eor;
+217;Attenkam;11.36;47.88;665;2;19710401;19760131;Hygrograph nach Frankenberg;Feuchteregistrierung, konv.;eor;
+217;Attenkam;11.36;47.88;665;2;19760201;19971016;Thermohygrograph;Temperatur- und Feuchtereg., konv.;eor;
+217;Attenkam;11.36;47.88;670;2;19971017;20041231;Thermohygrograph;Temperatur- und Feuchtereg., konv.;eor;
+217;Attenkam;11.36;47.88;670;2;20050101;20171126;Feuchtesonde HMP45D;Feuchtemessung, elektr.;eor;
+217;Attenkam;11.36;47.88;670;2;20171127;20230813;EE33;Feuchtemessung, elektr.;eor;
+217;Attenkam;11.36;47.88;670;2;20230816;20260419;EE33;Feuchtemessung, elektr.;eor;
+generiert: 17.06.2026 --  Deutscher Wetterdienst  --

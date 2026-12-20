@@ -1,0 +1,3 @@
+Stations_id;Stationshoehe;Geogr.Breite;Geogr.Laenge;von_datum;bis_datum;Stationsname
+  2319;  681.00; 47.8742; 11.7271;19520901;19581231;Holzkirchen
+  2319;  685.00; 47.8823; 11.6961;19821116;        ;Holzkirchen

@@ -1,0 +1,9 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Barometerhoehe ueber NN [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+232;Augsburg-Kriegshaber;10.86;48.38;477;498.5;19470101;19790531;Stationsbarometer;Luftdruckmessung, konv.;eor;
+232;Augsburg;10.93;48.42;461;462.8;19790601;19980318;Stationsbarometer;Luftdruckmessung, konv.;eor;
+232;Augsburg;10.94;48.43;462;476.7;19980319;20061214;Digitalbarometer AIR-DB;Luftdruckmessung, elektr.;eor;
+232;Augsburg;10.94;48.43;461.53;473.5;20061215;20100309;Digitalbarometer AIR-DB;Luftdruckmessung, elektr.;eor;
+232;Augsburg;10.94;48.43;461.53;476.7;20100310;20150223;Digitalbarometer AIR-DB;Luftdruckmessung, elektr.;eor;
+232;Augsburg;10.94;48.43;461.53;476.7;20150224;20190313;Digitalbarometer PTB 330 (ohne Anzeige, einfach);Luftdruckmessung, elektr.;eor;
+232;Augsburg;10.94;48.43;461.53;473.5;20190314;20260419;Digitalbarometer PTB 330 (ohne Anzeige, einfach);Luftdruckmessung, elektr.;eor;
+generiert: 17.06.2026 --  Deutscher Wetterdienst  --

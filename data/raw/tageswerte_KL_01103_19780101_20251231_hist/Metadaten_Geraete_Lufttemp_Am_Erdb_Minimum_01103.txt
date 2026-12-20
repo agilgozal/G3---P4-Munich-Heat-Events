@@ -1,0 +1,8 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+1103;Ebersberg;11.95;48.08;571;.05;19780101;19890930;Minimumthermometer;Temperaturmessung, konv.;eor;
+1103;Ebersberg;11.95;48.08;570;.05;19900101;19930531;Minimumthermometer;Temperaturmessung, konv.;eor;
+1103;Ebersberg;11.96;48.08;574;.05;19930601;20060630;Minimumthermometer;Temperaturmessung, konv.;eor;
+1103;Ebersberg-Halbing;11.99;48.1;591.5;.05;20061001;20120511;PT 100 (Luft);Temperaturmessung, elektr.;eor;
+1103;Ebersberg-Halbing;11.99;48.1;591.5;.05;20120519;20131111;PT 100 (Luft);Temperaturmessung, elektr.;eor;
+1103;Ebersberg-Halbing;11.99;48.1;591.5;.05;20131114;20260419;PT 100 (Luft);Temperaturmessung, elektr.;eor;
+generiert: 17.06.2026 --  Deutscher Wetterdienst  --

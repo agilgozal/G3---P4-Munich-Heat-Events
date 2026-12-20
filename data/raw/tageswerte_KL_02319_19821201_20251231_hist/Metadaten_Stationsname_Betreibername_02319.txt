@@ -1,0 +1,9 @@
+Stations_ID;Stationsname;Von_Datum;Bis_Datum
+  2319;Holzkirchen;19520901;19581231
+  2319;Holzkirchen;19821116;
+
+Stations_ID;Betreibername;Von_Datum;Bis_Datum
+  2319;Wetterdienst;19520901;19521110
+  2319;DWD;19521111;19581231
+  2319;DWD;19821116;
+generiert: 17.06.2026 --  Deutscher Wetterdienst  --
