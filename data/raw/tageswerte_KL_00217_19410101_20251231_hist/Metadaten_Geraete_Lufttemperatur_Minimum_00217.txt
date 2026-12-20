@@ -1,0 +1,6 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+217;Ammerland;11.37;47.9;661;2.2;19410101;19710331;Minimumthermometer;Temperaturmessung, konv.;eor;
+217;Attenkam;11.36;47.88;665;2.2;19710401;19971016;Minimumthermometer;Temperaturmessung, konv.;eor;
+217;Attenkam;11.36;47.88;670;2.2;19971017;20041231;Minimumthermometer;Temperaturmessung, konv.;eor;
+217;Attenkam;11.36;47.88;670;2;20050101;20260419;PT 100 (Luft);Temperaturmessung, elektr.;eor;
+generiert: 17.06.2026 --  Deutscher Wetterdienst  --

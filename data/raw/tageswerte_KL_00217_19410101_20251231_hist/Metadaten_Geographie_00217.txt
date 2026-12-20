@@ -1,0 +1,4 @@
+Stations_id;Stationshoehe;Geogr.Breite;Geogr.Laenge;von_datum;bis_datum;Stationsname
+   217;  661.00; 47.9026; 11.3734;19370624;19701231;Attenkam
+   217;  665.00; 47.8783; 11.3630;19710401;19971016;Attenkam
+   217;  670.00; 47.8774; 11.3643;19971017;        ;Attenkam

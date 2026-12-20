@@ -1,0 +1,9 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+232;Augsburg-Kriegshaber;;;;;19610101;19640331;Gerätetyp unbekannt;Windmessung, elektromechanisch;eor;
+232;Augsburg-Kriegshaber;10.86;48.38;477;29.5;19640401;19790531;Universal-Windschreiber 90;Windmessung, elektromechanisch;eor;
+232;Augsburg;10.93;48.42;461;10;19790601;19960422;Universal-Windschreiber 90;Windmessung, elektromechanisch;eor;
+232;Augsburg;10.93;48.42;461;10;19960423;19980318;Windsensor Classic 4.3303;Windmessung, elektr.;eor;
+232;Augsburg;10.94;48.43;462;9;19980319;20061214;Windsensor Classic 4.3303;Windmessung, elektr.;eor;
+232;Augsburg;10.94;48.43;461.53;9;20061215;20201026;Windsensor Classic 4.3303;Windmessung, elektr.;eor;
+232;Augsburg;10.94;48.43;461.53;9;20201027;20260419;Ultrasonic Anemometer 2D compact;Windmessung, elektr.;eor;
+generiert: 17.06.2026 --  Deutscher Wetterdienst  --

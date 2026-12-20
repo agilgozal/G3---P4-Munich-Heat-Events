@@ -1,0 +1,8 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+142;Altomünster;11.26;48.39;517;;19550101;19590728;Schneepegel;Schneehöhenmessung, manuell;eor;
+142;Altomünster;11.25;48.39;504;;19590729;19641122;Schneepegel;Schneehöhenmessung, manuell;eor;
+142;Altomünster;11.25;48.39;502;;19641123;19961031;Schneepegel;Schneehöhenmessung, manuell;eor;
+142;Altomünster-Pipinsried;11.29;48.41;498;;19961101;20051130;Schneepegel;Schneehöhenmessung, manuell;eor;
+142;Altomünster-Maisbrunn;11.31;48.41;510.5;;20051201;20220630;Schneepegel;Schneehöhenmessung, manuell;eor;
+142;Altomünster-Maisbrunn;11.31;48.41;510.5;;20241116;20260419;Schneepegel;Schneehöhenmessung, manuell;eor;
+generiert: 17.06.2026 --  Deutscher Wetterdienst  --
